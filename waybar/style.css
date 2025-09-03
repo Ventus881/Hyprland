@@ -1,0 +1,153 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: 'SF Pro Text', 'Inter', 'Segoe UI', 'NotoSans Nerd Font', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: rgba(19, 19, 60, 0.9);
+    color: #303079;
+    transition-property: background-color;
+    transition-duration: 0.5s;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    border: 2px solid #5252b5;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+#workspaces button {
+    padding: 0 15px;
+    background-color: rgba(218, 64, 177, 0.15);
+    color: #da40b1;
+    border-radius: 10px;
+    min-width: 37px;
+    margin: 2px;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid #da40b1;
+}
+
+#workspaces button:hover {
+    background-color: rgba(218, 64, 177, 0.3);
+}
+
+#workspaces button.active {
+    background-color: rgba(255, 15, 87, 0.15);
+    color: rgb(255, 15, 87);
+    font-weight: 600;
+    border: 2px solid rgb(255, 15, 87);
+}
+
+#workspaces button.urgent {
+    background-color: rgba(255, 107, 107, 0.15);
+    color: #ff6b6b;
+    border: 1px solid #ff6b6b;
+}
+
+#clock,
+#pulseaudio,
+#network,
+#bluetooth,
+#custom-weather {
+    padding: 8px 14px;
+    margin: 2px 3px;
+    color: #e0e0e0;
+    background-color: rgba(22, 33, 62, 0.6);
+    border-radius: 12px;
+    transition: all 0.2s ease-in-out;
+}
+
+#custom-fedora-logo {
+    color: #4ecdc4;
+    font-size: 35px;
+    padding: 0 15px;
+    margin-left: 5px;
+    margin-right: 8px;
+}
+
+#clock {
+    background-color: rgba(255, 107, 107, 0.15);
+    color: #ff6b6b;
+    font-weight: 600;
+    min-width: 140px;
+    padding: 8px 14px;
+    margin: 2px 3px;
+    border-radius: 12px;
+    border: 1px solid #ff6b6b
+}
+
+#clock:hover {
+    background-color: rgba(255, 107, 107, 0.3);
+}
+
+#pulseaudio {
+    background-color: rgba(78, 205, 196, 0.15);
+    color: #4ecdc4;
+    border: 1px solid #4ecdc4;
+}
+
+#pulseaudio:hover {
+    background-color: rgba(78, 205, 196, 0.25);
+}
+
+#pulseaudio.muted {
+    background-color: rgba(107, 76, 87, 0.15);
+    color: #ff6b6b;
+}
+
+#network {
+    background-color: rgba(139, 88, 167, 0.15);
+    color: #b167da;
+    border: 1px solid #9941c8;
+}
+
+#network:hover {
+    background-color: rgba(139, 88, 167, 0.25);
+}
+
+#network.disconnected {
+    background-color: rgba(255, 107, 107, 0.15);
+    color: #ff6b6b;
+}
+
+#bluetooth {
+    background-color: rgba(78, 205, 196, 0.15);
+    color: #4ecdc4;
+    border: 1px solid #4ecdc4;
+}
+
+#bluetooth:hover {
+    background-color: rgba(78, 205, 196, 0.25);
+}
+
+#bluetooth.disabled {
+    background-color: rgba(107, 76, 87, 0.15);
+    color: #6b4c57;
+}
+
+#custom-weather {
+    background-color: rgba(255, 230, 109, 0.15);
+    color: #ffe66d;
+    border: 1px solid #ffe66d;
+}
+
+#custom-weather:hover {
+    background-color: rgba(255, 230, 109, 0.25);
+}
+
+tooltip {
+    border-radius: 10px;
+    background-color: rgba(26, 10, 46, 0.95);
+    border: 1px solid rgba(62, 21, 221, 0.3);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+tooltip label {
+    color: #e0e0e0;
+    padding: 10px;
+}

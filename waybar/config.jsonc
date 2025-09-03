@@ -1,0 +1,94 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 48,
+    "spacing": 10,
+    "margin-top": 8,
+    "margin-left": 8,
+    "margin-right": 8,
+    
+    "modules-left": ["custom/fedora-logo", "hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["pulseaudio", "network", "bluetooth", "custom/weather"],
+    
+    "custom/fedora-logo": {
+        "format": "\ue7d9",
+        "tooltip": false
+    },
+    
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{icon}",
+        "format-icons": {
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "10": "10"
+        }
+    },
+    
+    "clock": {
+        "timezone": "Europe/Warsaw",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        // "format-alt": "{:%Y-%m-%d}",
+        "format": "\uf017  {:%H:%M %d/%m/%Y}",
+        "on-click": "gnome-calendar"
+    },
+    
+"pulseaudio": {
+        "scroll-step": 1,
+        "format": "\uf028  {volume}%",
+        "format-bluetooth": "\uf025  {volume}%",
+        "format-bluetooth-muted": "\ueee8",
+        "format-muted": "\ueee8  {format_source}",
+        "format-source": "{volume}%",
+        "format-source-muted": "\ueee8",
+        "format-icons": {
+            "headphone": "\uf025",
+            "hands-free": "\uf025",
+            "headset": "\uf025",
+            "phone": "\uf10b",
+            "portable": "\uf028",
+            "car": "\uf1b9",
+            "default": ["\ueee8", "\uf026", "\uf027", "\uf028"]
+        },
+        "on-click": "pavucontrol",
+        "on-click-right": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
+    },
+    
+    "network": {
+        "format-wifi": "\uf1eb  {signalStrength}%",
+        "format-ethernet": "\udb80\ude00  {ipaddr}/{cidr}",
+        "tooltip-format": "{ifname} via {gwaddr}",
+        "format-linked": " {ifname} (No IP)",
+        "format-disconnected": "\uf071  Disconnected",
+        "format-alt": "{ifname}: {ipaddr}/{cidr}",
+        "on-click": "kcmshell6 kcm_networkmanagement"
+    },
+    
+    "bluetooth": {
+        "format": "\udb80\udcaf  {status}",
+        "format-connected": "\udb80\udcaf  {device_alias}",
+        "format-connected-battery": "\udb80\udcb0  {device_alias} {device_battery_percentage}%",
+        "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_address}\t{device_battery_percentage}%",
+        "on-click": "blueman-manager"
+    },
+    
+        "custom/weather": {
+        "format": "{}",
+        "tooltip": true,
+        "interval": 3600,
+        "exec": "~/.config/waybar/weather.sh",
+        "return-type": "json"
+    }
+}

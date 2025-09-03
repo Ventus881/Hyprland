@@ -1,0 +1,159 @@
+    * {
+        border: none;
+        border-radius: 10px;
+        font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+        transition: all 0.2s ease-in-out;
+    }
+    
+    .control-center {
+        background-color: rgba(19, 19, 60, 0.4);
+        border: 3px solid #5252b5;
+        color: rgb(255, 107, 107);
+    }
+    /* Title */
+    
+    .title {
+        font-size: 15px;
+        font-weight: bold;
+        color: #89b4fa;
+        margin-bottom: 6px;
+    }
+    /* Buttons-grid */
+    
+    .widget-buttons-grid {
+        background-color: rgb(19, 19, 60);
+        border: 2px solid rgb(52, 60, 131);
+        border-radius: 10px;
+        padding: 6px;
+        margin: 8px;
+    }
+    
+    .widget-buttons-grid button {
+        min-height: 30px;
+        min-width: 70px;
+        padding: 6px;
+        margin: 2px;
+    }
+    
+    button {
+        background-color: rgb(52, 60, 131);
+        border: 2px solid rgb(26, 34, 92);
+        color: rgb(255, 107, 107);
+    }
+    
+    button:hover {
+        background: rgba(52, 60, 131, 0.4);
+        border: 2px solid rgb(52, 60, 131);
+    }
+    /* Volume, backlight */
+    
+    .widget-volume {
+        background: rgb(19, 19, 60);
+        border: 2px solid rgb(52, 60, 131);
+        border-radius: 10px;
+        padding: 6px;
+        margin: 8px;
+    }
+    
+    .widget-volume scale trough {
+        background: #3e3e5c;
+    }
+    
+    .widget-volume scale highlight {
+        background: rgb(66, 76, 163);
+    }
+    
+    .widget-volume scale slider {
+        background: rgb(66, 76, 163);
+        border: 2px solid #1e1e2e;
+    }
+    /* mpris */
+    
+    .widget-mpris {
+        background-color: rgb(19, 19, 60);
+        border: 2px solid rgb(52, 60, 131);
+        border-radius: 10px;
+        padding: 6px;
+        margin: 8px;
+    }
+    
+    .widget-mpris-player {
+        border: 2px solid rgb(52, 60, 131);
+    }
+    
+    .widget-mpris button:hover {
+        background: rgba(52, 60, 131, 0.7);
+    }
+    
+    .widget-mpris button:active {
+        background-color: rgb(52, 60, 131);
+        border: 2px solid rgb(26, 34, 92);
+        color: rgb(255, 107, 107);
+    }
+    /* dnd */
+    
+    .widget-dnd {
+        background-color: rgb(19, 19, 60);
+        border: 2px solid rgb(52, 60, 131);
+        border-radius: 10px;
+        padding: 6px;
+        margin: 8px;
+    }
+    
+    .widget-dnd label {
+        font-weight: 600;
+        color: rgb(255, 107, 107);
+    }
+    
+    .widget-dnd switch {
+        background-color: rgb(66, 76, 163);
+    }
+    
+    .widget-dnd switch slider {
+        background: rgb(66, 76, 163);
+        border: 2px solid #1e1e2e;
+    }
+    
+    .widget-dnd switch:checked {
+        background-color: rgb(255, 107, 107);
+        /* color: rgb(255, 107, 107); */
+    }
+    /* Notifications */
+    
+    .notification {
+        background-color: rgb(19, 19, 60);
+        border: 2px solid rgb(52, 60, 131);
+        color: rgb(255, 107, 107);
+        border-radius: 10px;
+        padding: 6px;
+        margin: 8px;
+    }
+    
+    .notification-background {
+        background-color: rgba(19, 19, 60, 1);
+        /* background: transparent; */
+    }
+    
+    .notification-group {
+        border: 2px solid rgb(52, 60, 131);
+        border-radius: 10px;
+        margin: 8px;
+    }
+    
+    .notification .notification-content {
+        margin: 7px;
+    }
+    
+    .notification-content .summary {
+        color: rgb(255, 107, 107);
+    }
+    
+    .notification-content .time {
+        color: rgb(140, 146, 196);
+    }
+    
+    .notification-content .body {
+        color: rgb(192, 107, 107);
+    }
